@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** |Ramanaa J | **Reg. No.:** |26005005 |
+| **Name:** |Ramanaa J | **Reg. No.:** |212226100036 |
 |---|---|---|---|
 | **Date:** |21/10/26 | **Batch / Section:** |26ODJ150 |
 
